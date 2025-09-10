@@ -1,0 +1,1 @@
+CHARSET_POOL = ["ascii","utf-7","base64","utf-8","utf-8le","utf-8be","utf-16","quoted-printable"]

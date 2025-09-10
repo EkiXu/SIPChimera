@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+logs/
+
+
+corpus/
+corpus_*/
+retest/
+solutions/
+local_tests/
+sbc_test/
+results/
+
+*.log
+*.egg-info
+*.pcap
+
+# Virtual environments
+.venv
