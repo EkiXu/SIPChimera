@@ -4,6 +4,22 @@
 
 SIPChimera is a SIP (Session Initiation Protocol) fuzzer designed to identify parsing ambiguity vulnerabilities between User Agents and Proxy servers. It focuses on fuzzing ambiguous-based identity spoofing vulnerabilities among SIP implementations.
 
+# How to cite us?
+This framework is based on our latest research,"SIPConfusion: Exploiting SIP Semantic Ambiguities for Caller ID and SMS Spoofing", accepted at NDSS '26.
+
+If you want to cite us, please use the following (BibTeX) reference:
+
+```
+@inproceedings{wang2026sipconfusion,
+  title     = {SIPconfusion: Exploiting SIP Semantic Ambiguities for Caller ID and SMS Spoofing},
+  author    = {Wang, Qi and Chen, Jianjun and Yang, Jingcheng and Zhang, Jiahe and Yang, Yaru and Duan, Haixin},
+  booktitle = {Proceedings of the 33rd Network and Distributed System Security Symposium (NDSS)},
+  year      = {2026},
+  publisher = {Internet Society},
+  url       = {https://www.ndss-symposium.org/ndss-paper/sipconfusion-exploiting-sip-semantic-ambiguities-for-caller-id-and-sms-spoofing/}
+}
+```
+
 ## Features
 
 - Grammar-based fuzzing using RFC specifications
